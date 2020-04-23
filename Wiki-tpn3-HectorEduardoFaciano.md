@@ -1,10 +1,12 @@
-Welcome to the tpn3-HectorEduardoFaciano wiki!
+# Welcome to the tpn3-HectorEduardoFaciano wiki!
 
-2.¿Qué es una wiki?¿Para que suele usarse? Investigue, como usar la wiki del github.  
+## 2.¿Qué es una wiki?¿Para que suele usarse? Investigue, como usar la wiki del github.  
 * La wiki es una sección de nuestro repositorio.
 * Se usa para diseñar la hoja de ruta de su proyecto, mostrar el estado actual y documentar mejor el software.
-* Editando la primera página.
-* * Vamos a https://github.com/login nos autenticamos con nuestro usuario de Github.
+* Como usar la wiki...
+
+Editando la primera página.
+Vamos a https://github.com/login nos autenticamos con nuestro usuario de Github.
 
 Una vez autenticados, en el menú Switch Context (debemos pulsar sobre él para desplegarlo) nos aparecerán los repositorios a los que pertenecemos.
 
@@ -46,3 +48,10 @@ Como no podía ser de otra manera, GitHub nos permite clonar la Wiki de nuestro 
 Para ello pinchamos en el sub-menu Git Access, copiamos la url que nos aparece (en mi caso https://marlandy@github.com/autentia/mirepositorio.wiki.git) y tecleamos el siguiente comando (como usuario root):
 
 $ sudo git clone https://marlandy@github.com/autentia/mirepositorio.wiki.git
+
+## 3.  Diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?
+* La diferencia entre memoria dinámica y estática es que durante la ejecución de un programa en la memoria dinámica el tamaño de la estructura puede cambiar y en la memoria estática el tamaño de la estructura no cambia.
+* Características
+* * Memoria dinámica: Usa menos transistores. Es mas rápida. Requiere refresco (Cte. de fugas). Mas lenta y barata que la estática.
+* * Memoria estática: Cada celda necesita 6 transistores. Retiene su valor mientras esté alimentada. Mas rápida y cara que la dinámica.
+* El uso de memoria dinámica es necesario cuando no se sabe el numero exacto de datos o elementos a tratar y es asignada en tiempo de ejecución. Lo contrario sucede con la memoria estática, es asignada por el programador en tiempo de compilación cuando se conoce el numero de datos a tratar. 
